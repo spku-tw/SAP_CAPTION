@@ -22,13 +22,14 @@ SAP Business One 10.0 欄位名稱對照資料庫（SQLite），供整合開發�
 | OCRD | 423 | 396 | 未匹配 27 欄為客戶自訂欄位 |
 | OITM | 392 | 346 | 未匹配 46 欄為客戶自訂欄位 |
 | ORDR | 542 | 481 | 未匹配 61 欄為客戶自訂欄位；目錄 489 欄中 8 個巴西在地化欄位（序 482–489）未含於匯出 |
+| OACT | 130 | 130 | 全部匹配（無客戶自訂欄位）；目錄 131 欄中 1 個 EU 在地化欄位（EUBPRelvnt）未含於匯出；Tax Definition 同名 2 Field 依目錄順序指派 |
 
 ## 資料來源
 
 - **Field 目錄**：SAP B1 10.0 SDK Help 靜態文件
   `https://help.sap.com/doc/089315d8d0f8475a9fc84fb919b501a3/10.0/en-US/SDKHelp/<TABLE>.html`
   （依表名取頁面，解析 Field／Description／Type 目錄表；OCRD 使用工作簿內之目錄分頁）
-- **TW／EN 名稱**：欄位匯出工作簿（`OCRD.xlsx`、`OITM.xlsx`、`ORDR.xlsx`）之 CAPTION 分頁，由 `build-caption.py`（ORDR 起使用 `build-caption_V2.py`）產生
+- **TW／EN 名稱**：欄位匯出工作簿（`OACT.xlsx`、`OCRD.xlsx`、`OITM.xlsx`、`ORDR.xlsx`）之 CAPTION 分頁，由 `build-caption.py`（ORDR 起使用 `build-caption_V2.py`）產生
 
 ## 重建
 
